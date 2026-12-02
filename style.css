@@ -504,3 +504,21 @@ td:first-child {
   }
 }
 
+.foto-perfil {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top center;
+  border: 2px solid #4f7cff;  
+  margin-bottom: 16px;
+  display: block;
+}
+
+.banner-hero {
+  background-image: linear-gradient(rgba(10, 15, 28, 0.72), rgba(10, 15, 28, 0.88)), url("img/banner.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+

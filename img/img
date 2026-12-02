@@ -1,0 +1,20 @@
+<div class="card">
+  <img src="img/mariana.png" alt="Mariana Costa" class="foto-perfil">
+  <h3>Mariana Costa</h3>
+  <span>Head de Cloud Architecture</span>
+  <p>Especialista em sistemas distribuídos, Kubernetes e migração de infraestruturas críticas de alta disponibilidade.</p>
+</div>
+
+<div class="card">
+  <img src="img/rafael.png" alt="Rafael Mendes" class="foto-perfil">
+  <h3>Rafael Mendes</h3>
+  <span>Lead AI & Data Scientist</span>
+  <p>Mestre em Ciência da Computação, lidera o desenvolvimento de modelos generativos e análise preditiva corporativa.</p>
+</div>
+
+<div class="card">
+  <img src="img/camila.png" alt="Camila Ferreira" class="foto-perfil">
+  <h3>Camila Ferreira</h3>
+  <span>Chief Information Security Officer (CISO)</span>
+  <p>Certificada em segurança ofensiva e arquitetura Zero Trust, coordena auditorias e resposta a incidentes.</p>
+</div>
