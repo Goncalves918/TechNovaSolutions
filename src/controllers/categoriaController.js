@@ -1,4 +1,3 @@
-// SERVICE: a logica de Categoria e o SQL que vai para o banco.
 const { db } = require("../config/db");
 
 async function listarCategorias() {
